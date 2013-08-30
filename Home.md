@@ -45,6 +45,7 @@ Software Freedom Day青岛站作为SFD活动的一部分, 旨在在校园内最�
 + 展示与讲座. 
 + 发放礼品. 
 
+[[Content]]
 [[讲座]]
 
 ### After 21st Sep.
