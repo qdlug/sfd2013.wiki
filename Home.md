@@ -11,7 +11,7 @@ Software Freedom Day青岛站作为SFD活动的一部分, 旨在在校园内最�
 + 主办单位: 中国海洋大学CoYouth Club
 + 协办单位: _(updating)_ 
 + 支持单位: _(updating)_
-+ 官方网站: http://qdlug.github.io/sfd2013/ _(近日上线)_
++ 官方网站: http://qdlug.github.io/sfd2013/ 
 
 ## 活动内容
 + 路演
