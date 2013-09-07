@@ -1,8 +1,8 @@
-<a href="http://www.softwarefreedomday.org/"><img src="http://www.softwarefreedomday.org/countdown/banner1-UTC+8-zh_CN.png" border="0" width="160" height="90" alt="让我们一起为09月21日的自由软件日(SFD)庆祝吧！"></a>
+<a href="http://www.softwarefreedomday.org/"><img src="http://www.softwarefreedomday.org/countdown/banner1-UTC+8-zh_CN.png" border="0" width="160" height="90" alt="让我们一起为09月21日的软件自由日(SFD)庆祝吧！"></a>
 ## 活动概述 
-"自由软件日(SFD)"是全世界自由/开源软件(FOSS)的节日. 我们希望借此活动能够向公众介绍在教育, 政务, 商业等所有领域使用高质量自由/开源软件的益处. 在全球, 非赢利组织——国际自由软件基金会(SFI)为SFD活动提供必要的合作和支持, 而遍布全球的志愿者团队负责筹办当地的SFD活动来推动其社区的发展. 
+"软件自由日(SFD)"是全世界自由/开源软件(FOSS)的节日. 我们希望借此活动能够向公众介绍在教育, 政务, 商业等所有领域使用高质量自由/开源软件的益处. 在全球, 非赢利组织——国际自由软件基金会(SFI)为SFD活动提供必要的合作和支持, 而遍布全球的志愿者团队负责筹办当地的SFD活动来推动其社区的发展. 
 
-"自由软件日2013"将于2013年9月21日在全世界各地多个城市同期拉开帷幕. 
+"软件自由日2013"将于2013年9月21日在全世界各地多个城市同期拉开帷幕. 
 
 Software Freedom Day青岛站作为SFD活动的一部分, 旨在在校园内最大限度地普及自由/开源软件的概念以及相关知识, 介绍并推广使用一些常用的自由/开源软件, 如FireFox等.  
 
