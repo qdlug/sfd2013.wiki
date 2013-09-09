@@ -25,7 +25,7 @@
 + 撰写邀请函
 + 发送至lug
  + 张涤凡 cheungtifan at gmail.com [linkedin](http://www.linkedin.com/in/cheungtifan/zh-cn)
- + Gavin Shan [linkedin](cn.linkedin.com/pub/gavin-shan/20/a99/9a8)
+ + Gavin Shan [linkedin](http://cn.linkedin.com/pub/gavin-shan/20/a99/9a8)
  + sdubuntu
  + http://lgn21st.iteye.com/
  + http://www.yeelink.net/
