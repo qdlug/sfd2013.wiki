@@ -13,7 +13,7 @@ Software Freedom Day青岛站作为SFD活动的一部分, 旨在在校园内最�
 + 官方网站: http://qdlug.github.io/sfd2013/ 
 
 ## 活动内容
-+ 路演 _(更新中)_ 
++ <del>路演</del> 
 + [[讲座]]
 + 线上问答互动 _(更新中)_ 
 
